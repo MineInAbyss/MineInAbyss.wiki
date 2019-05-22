@@ -14,6 +14,8 @@ I wouldn't be surprised if I missed something, so be sure to ask questions in `#
 * Install [Java JDK 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html), you need to click **Accept License Agreement** and select your OS. For all of these, you can pretty much just click through the installers until they finish.
 * Install [IntelliJ](https://www.jetbrains.com/idea/), our recommended Java IDE. Click on the Community edition when downloading, since Ultimate is paid for.
 * Install [git](https://git-scm.com/downloads).
+* You will need a working Spigot/Paper server to test the plugin. Get the [Paper jar](https://papermc.io/downloads#Paper-1.13), then install Paper with [this guide](https://paper.readthedocs.io/en/stable/server/getting-started.html). 
+  We are currently running a `1.13.2` server, and our plugins are designed to work with this version of Spigot.
 
 ## Forking and cloning a git project
 
@@ -47,15 +49,15 @@ There's one last thing you need though. You can code all you want right now, but
 
 To build the project, you need to click on the `Add Configuration` button in the top right, 
 
-![Add configuration](docs/add-config.png)
+![Add configuration](images/add-config.png)
 
 In the window that opens, press `+`, then click `Gradle`
 
-![Add Gradle config](docs/config-window.png)
+![Add Gradle config](images/config-window.png)
 
 Next, you can select the `Gradle project` by clicking the little folder with the blue square to the right. For our simpler plugins, you will only have one option, but for the main `MineInAbyss` plugin, you want to select the inner `MineInAbyss:MineInAbyss` project. This is because it uses and API which we've separated into a separate Gradle project. Next, in `Tasks` type build. Finally, give the configuration a name. It should end up looking similar to this.
 
-![Gradle build configuration](docs/gradle-build-config.png)
+![Gradle build configuration](images/gradle-build-config.png)
 
 If you press `OK`, then click the little green triangle (or `Shift+F10` on Windows) the project should begin to build!
 
@@ -74,7 +76,7 @@ build.dependsOn copyJar
 
 Notice that this registers as a change in git, so sometimes people end up pushing their own `copyJar` task, when everyone else doesn't use that directory. To solve this, you can make a new changelist in IntelliJ, which will stop you from accidentally committing your changes here. The video below shows how:
 
-![change changelist](docs/change-changelist.gif)
+![change changelist](images/change-changelist.gif)
 
 Now it's finally time to celebrate your first step into actually beginning to work on one of the projects :tada::tada::tada:
 
@@ -82,4 +84,4 @@ I may add another tutorial on creating Spigot plugins from scratch with our grad
 
 ## Further reading​​
 
-Looking around a bit, I found [this series](https://www.youtube.com/watch?v=ZlWkKnNiO-0&list=PLdnyVeMcpY7-d7w7QVJ9dTlBoxb4xt_aN&index=4), which looks like it should cover enough basics to get you started. You can use the [Spigot Javadoc](https://hub.spigotmc.org/javadocs/spigot/index.html?overview-summary.html) to find what classes do what once you get the hang of basics. Just Googling any questions can also often bring up existing forum threads about problems.
+Looking around a bit, I found [this series](https://www.youtube.com/watch?v=ZlWkKnNiO-0&list=PLdnyVeMcpY7-d7w7QVJ9dTlBoxb4xt_aN&index=4), which looks like it should cover enough basics to get you started. You can use the [Spigot Javadoc](https://hub.spigotmc.org/javaimages/spigot/index.html?overview-summary.html) to find what classes do what once you get the hang of basics. Just Googling any questions can also often bring up existing forum threads about problems.
