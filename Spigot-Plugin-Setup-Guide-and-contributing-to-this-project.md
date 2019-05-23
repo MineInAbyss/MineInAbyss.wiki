@@ -1,11 +1,9 @@
 
 # Plugin Setup Guide
 
-(I will fix images soon)
-
 This tutorial applies to many of our other projects, but covers specifically how to setup the MineInAbyss plugin. We will be using IntelliJ for this tutorial, and making a fork of this GitHub repository. 
 
-I wouldn't be surprised if I missed something, so be sure to ask questions in `#plugin-dev` on our Discord.
+It is possible I missed something, feel free to ask questions in `#plugin-dev` on our [Discord](https://discord.gg/qWAMBSK).
 
 \- Offz
 
