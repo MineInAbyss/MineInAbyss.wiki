@@ -3,7 +3,7 @@
 This guide will explain the setup and build our plugins, as well as general code expectations for contributions.
 
 - We collaborate through GitHub and manage our issues using [GitHub projects](https://github.com/orgs/MineInAbyss/projects). 
-- For more general info on contributions check out https://mineinabyss.com/conributing. 
+- For more general info on contributions check out https://mineinabyss.com/contributing. 
 - If you are new to git or GitHub, check out https://guides.github.com/.
 
 # Setup
@@ -18,7 +18,7 @@ You will need a working Spigot/Paper server if you wish to test plugins. Some pl
 
 You may download a plugin jar for KotlinSpice by going onto the CI workflow, downloading the artifact, and unzipping it. We will eventually have automatic releases set up.
 
-Some plugins require extra dependencies, most often ProtocolLib. We will try to list them on each plugins README page.
+Some plugins require extra dependencies, most often ProtocolLib. We will try to list them on each plugin's README page.
 
 # Building
 
@@ -43,7 +43,7 @@ Most of our projects automatically copy the generated jar to a specified `plugin
 
 ### Composite builds
 
-We use Gradle's composite builds to work on tro projects at once. Most of our projects have config options in the `gradle.properties` to include certain local projects. This makes working on two projects at once super convenient. The projects must be cloned to the same folder, i.e.:
+We use Gradle's composite builds to work on two projects at once. Most of our projects have config options in the `gradle.properties` to include certain local projects. This makes working on two projects at once super convenient. The projects must be cloned to the same folder, i.e.:
 
 ```
 Projects
