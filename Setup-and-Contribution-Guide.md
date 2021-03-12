@@ -74,7 +74,9 @@ We have looked at setting up ktlint before but there are currently no plans to s
 
 ### Workflows and GitHub Packages
 
-Most of our projects have CI and GitHub Package publish workflows. GitHub packages acts like a maven repo for us to publish to, though sadly they require authentication even for public packages normally. I've built a gradle plugin called [gpr-for-gradle](https://github.com/0ffz/gpr-for-gradle) which we use to automatically authenticate and configure these package repos.
+Some of our projects have CI and GitHub Package publish workflows. GitHub packages acts like a maven repo for us to publish to, though sadly they require authentication even for public packages normally. I originally made a gradle plugin called [gpr-for-gradle](https://github.com/0ffz/gpr-for-gradle) which automatically authenticates and configure these package repos, but it's rather inconvenient for others to use.
+
+We have recently set up our own maven repo at https://repo.mineinabyss.com and most of our packages will migrate to there.
 
 ### Shared gradle
 
