@@ -1,1 +1,1 @@
-Welcome to the MineInAbyss wiki!
+This wiki has been moved over to https://wiki.mineinabyss.com/contribute/
