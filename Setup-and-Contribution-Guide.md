@@ -1,1 +1,1 @@
-This guide has been moved over to https://wiki.mineinabyss.com/contribute/
+This guide has been moved over to https://mineinabyss.com/contributing
